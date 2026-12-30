@@ -2,684 +2,686 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>MC TECH Laptop Solutions | Laptop Service in New Thippasandra, Bengaluru</title>
-
-  <meta name="description" content="MC TECH Laptop Solutions, New Thippasandra, Bengaluru. Contact us for laptop servicing, Windows installation, RAM and SSD upgrades, software installation and computer support.">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#071426">
-
-  <!-- Keep your existing Google Search Console verification tag here. -->
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --bg: #071426;
-      --panel: #10243d;
-      --text: #f5f8ff;
-      --muted: #c0ccdc;
-      --blue: #37b6ff;
-      --orange: #ff9f43;
-      --line: rgba(255,255,255,.13);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      font-family: Inter, Arial, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.7;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1120px, 92%);
-      margin: auto;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(7,20,38,.96);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(12px);
-    }
-
-    .navbar {
-      min-height: 75px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 12px 0;
-    }
-
-    .brand {
-      font-size: 1.3rem;
-      font-weight: 900;
-      white-space: nowrap;
-    }
-
-    .brand span {
-      color: var(--orange);
-    }
-
-    nav {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: var(--muted);
-      font-size: .9rem;
-    }
-
-    nav a:hover,
-    .social-links a:hover {
-      color: var(--blue);
-    }
-
-    .hero {
-      padding: 85px 0;
-      background:
-        radial-gradient(ellipse at 80% 25%, rgba(55,182,255,.17), transparent 42%),
-        radial-gradient(ellipse at 10% 90%, rgba(255,159,67,.12), transparent 40%);
-      overflow: hidden;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      align-items: center;
-      gap: 45px;
-    }
-
-    .eyebrow {
-      color: var(--orange);
-      text-transform: uppercase;
-      font-size: .85rem;
-      font-weight: 800;
-      letter-spacing: 2px;
-    }
-
-    h1 {
-      font-size: clamp(2.3rem, 5vw, 4.3rem);
-      line-height: 1.13;
-      margin: 18px 0;
-      letter-spacing: -1.5px;
-    }
-
-    h1 span {
-      color: var(--blue);
-    }
-
-    .hero p,
-    .section-intro {
-      color: var(--muted);
-      max-width: 700px;
-    }
-
-    .actions {
-      display: flex;
-      gap: 13px;
-      flex-wrap: wrap;
-      margin-top: 26px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 20px;
-      border-radius: 10px;
-      font-weight: 800;
-      transition: transform .2s, box-shadow .2s;
-    }
-
-    .btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 25px rgba(0,0,0,.3);
-    }
-
-    .btn-primary {
-      color: #061425;
-      background: linear-gradient(135deg, var(--blue), #1685df);
-    }
-
-    .btn-secondary {
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.04);
-    }
-
-    .laptop-stage {
-      display: grid;
-      place-items: center;
-      min-height: 310px;
-      perspective: 900px;
-    }
-
-    .laptop {
-      width: min(360px, 100%);
-      animation: float 4s ease-in-out infinite;
-      transform: rotateY(-12deg) rotateX(4deg);
-      filter: drop-shadow(0 25px 25px rgba(0,0,0,.4));
-    }
-
-    .screen {
-      aspect-ratio: 16 / 10;
-      border: 9px solid #718096;
-      border-bottom-width: 13px;
-      border-radius: 14px 14px 6px 6px;
-      background: linear-gradient(140deg, #0a2444, #126cb4 55%, #ff9f43);
-      display: grid;
-      place-items: center;
-      text-align: center;
-      padding: 15px;
-    }
-
-    .screen strong {
-      font-size: 2rem;
-      text-shadow: 0 4px 14px #001;
-    }
-
-    .screen small {
-      display: block;
-      letter-spacing: 2px;
-    }
-
-    .base {
-      height: 13px;
-      width: 112%;
-      margin-left: -6%;
-      background: linear-gradient(#d4dce7, #66788c);
-      border-radius: 2px 2px 18px 18px;
-    }
-
-    @keyframes float {
-      0%, 100% {
-        transform: translateY(0) rotateY(-12deg) rotateX(4deg);
-      }
-      50% {
-        transform: translateY(-12px) rotateY(-7deg) rotateX(3deg);
-      }
-    }
-
-    section {
-      padding: 70px 0;
-    }
-
-    .section-heading {
-      font-size: clamp(1.8rem, 4vw, 2.7rem);
-      line-height: 1.2;
-      margin-bottom: 14px;
-    }
-
-    .section-intro {
-      margin-bottom: 30px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .card {
-      padding: 25px;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      background: linear-gradient(145deg, #122a47, #0a192d);
-      transition: transform .25s, border-color .25s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: var(--blue);
-    }
-
-    .symbol {
-      font-size: 2rem;
-      margin-bottom: 10px;
-    }
-
-    .card h3 {
-      margin-bottom: 8px;
-      font-size: 1.12rem;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: .95rem;
-    }
-
-    .about {
-      background: rgba(255,255,255,.025);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 35px;
-      align-items: start;
-    }
-
-    .check-list {
-      list-style: none;
-      margin-top: 20px;
-    }
-
-    .check-list li {
-      color: var(--muted);
-      margin: 10px 0;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      color: var(--orange);
-      font-weight: 900;
-      margin-right: 10px;
-    }
-
-    .contact-box {
-      padding: 28px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-    }
-
-    .contact-box p {
-      margin: 14px 0;
-      color: var(--muted);
-      overflow-wrap: anywhere;
-    }
-
-    .contact-box strong {
-      color: var(--text);
-    }
-
-    .faq-item {
-      padding: 20px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .faq-item h3 {
-      margin-bottom: 7px;
-      font-size: 1.05rem;
-    }
-
-    .faq-item p {
-      color: var(--muted);
-    }
-
-    .social-section {
-      padding: 35px 0;
-      text-align: center;
-      background: #0a1a2e;
-      border-top: 1px solid var(--line);
-    }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 15px;
-    }
-
-    .social-links a {
-      display: inline-block;
-      padding: 8px 13px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      color: var(--muted);
-    }
-
-    footer {
-      padding: 25px 0;
-      text-align: center;
-      color: var(--muted);
-      font-size: .9rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .whatsapp {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 200;
-      border-radius: 50px;
-      background: #25d366;
-      color: #062014;
-      padding: 12px 17px;
-      font-weight: 900;
-      box-shadow: 0 8px 25px rgba(0,0,0,.35);
-    }
-
-    @media (max-width: 800px) {
-      .hero-grid,
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 60px 0;
-      }
-
-      .cards {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .navbar {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      nav {
-        gap: 13px;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      section {
-        padding: 50px 0;
-      }
-
-      .laptop-stage {
-        min-height: 230px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        animation: none !important;
-        scroll-behavior: auto !important;
-        transition: none !important;
-      }
-    }
-  </style>
-
-  <!-- Schema.org structured data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ComputerStore",
-    "name": "MC TECH Laptop Solutions",
-    "telephone": "+91-9542153367",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "No. 2, 7th Main, HAL 3rd Stage, New Thippasandra",
-      "addressLocality": "Bengaluru",
-      "addressRegion": "Karnataka",
-      "postalCode": "560075",
-      "addressCountry": "IN"
-    },
-    "areaServed": {
-      "@type": "Place",
-      "name": "New Thippasandra, Bengaluru"
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MC TECH Laptop Solutions | Laptop Service Bengaluru</title>
+
+<meta name="description" content="MC TECH Laptop Solutions in New Thippasandra, Bengaluru. Laptop servicing, motherboard repair, Windows installation, RAM and SSD upgrades and laptop diagnostics software.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#071426">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#071426;
+  --panel:#10243d;
+  --text:#f5f8ff;
+  --muted:#c0ccdc;
+  --blue:#37b6ff;
+  --orange:#ff9f43;
+  --line:rgba(255,255,255,.13);
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body {
+  font-family:Inter,Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.7;
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.container {
+  width:min(1120px,92%);
+  margin:auto;
+}
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(7,20,38,.97);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px);
+}
+
+.navbar {
+  min-height:75px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  padding:12px 0;
+}
+
+.brand {
+  font-size:1.3rem;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+.brand span {
+  color:var(--orange);
+}
+
+nav {
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+nav a {
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+nav a:hover {
+  color:var(--blue);
+}
+
+.hero {
+  padding:85px 0;
+  background:
+  radial-gradient(ellipse at 80% 25%,rgba(55,182,255,.17),transparent 42%),
+  radial-gradient(ellipse at 10% 90%,rgba(255,159,67,.12),transparent 40%);
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:45px;
+}
+
+.eyebrow {
+  color:var(--orange);
+  text-transform:uppercase;
+  font-size:.85rem;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+h1 {
+  font-size:clamp(2.3rem,5vw,4.3rem);
+  line-height:1.13;
+  margin:18px 0;
+}
+
+h1 span {
+  color:var(--blue);
+}
+
+.hero p,.section-intro {
+  color:var(--muted);
+  max-width:700px;
+}
+
+.actions {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-top:26px;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px 20px;
+  border-radius:10px;
+  font-weight:800;
+  transition:.2s;
+}
+
+.btn:hover {
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.btn-primary {
+  color:#061425;
+  background:linear-gradient(135deg,var(--blue),#1685df);
+}
+
+.btn-secondary {
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.04);
+}
+
+.laptop-stage {
+  display:grid;
+  place-items:center;
+  min-height:310px;
+}
+
+.laptop {
+  width:min(360px,100%);
+  animation:float 4s ease-in-out infinite;
+  filter:drop-shadow(0 25px 25px rgba(0,0,0,.4));
+}
+
+.screen {
+  aspect-ratio:16/10;
+  border:9px solid #718096;
+  border-bottom-width:13px;
+  border-radius:14px 14px 6px 6px;
+  background:linear-gradient(140deg,#0a2444,#126cb4 55%,#ff9f43);
+  display:grid;
+  place-items:center;
+  text-align:center;
+}
+
+.screen strong {
+  font-size:2rem;
+}
+
+.screen small {
+  display:block;
+  letter-spacing:2px;
+}
+
+.base {
+  height:13px;
+  width:112%;
+  margin-left:-6%;
+  background:linear-gradient(#d4dce7,#66788c);
+  border-radius:2px 2px 18px 18px;
+}
+
+@keyframes float {
+  0%,100% {transform:translateY(0)}
+  50% {transform:translateY(-12px)}
+}
+
+section {
+  padding:70px 0;
+}
+
+.section-heading {
+  font-size:clamp(1.8rem,4vw,2.7rem);
+  margin-bottom:14px;
+  line-height:1.2;
+}
+
+.section-intro {
+  margin-bottom:30px;
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.card {
+  display:block;
+  padding:25px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:linear-gradient(145deg,#122a47,#0a192d);
+  transition:.25s;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  border-color:var(--blue);
+}
+
+.symbol {
+  font-size:2rem;
+  margin-bottom:10px;
+}
+
+.card h3 {
+  margin-bottom:8px;
+  font-size:1.12rem;
+}
+
+.card p {
+  color:var(--muted);
+  font-size:.95rem;
+}
+
+.software {
+  background:linear-gradient(135deg,#102c4c,#071426);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
+.software-box {
+  padding:35px;
+  border:1px solid rgba(55,182,255,.4);
+  border-radius:18px;
+  background:linear-gradient(145deg,#122a47,#09192d);
+}
+
+.software-box h3 {
+  font-size:1.5rem;
+  margin:10px 0;
+}
+
+.software-box p {
+  color:var(--muted);
+}
+
+.download-info {
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:20px;
+  color:var(--blue);
+  font-size:.9rem;
+}
+
+.about {
+  background:rgba(255,255,255,.025);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+}
+
+.check-list {
+  list-style:none;
+  margin-top:20px;
+}
+
+.check-list li {
+  color:var(--muted);
+  margin:10px 0;
+}
+
+.check-list li::before {
+  content:"✓";
+  color:var(--orange);
+  font-weight:900;
+  margin-right:10px;
+}
+
+.contact-box {
+  padding:28px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:18px;
+}
+
+.contact-box p {
+  margin:14px 0;
+  color:var(--muted);
+}
+
+.contact-box strong {
+  color:var(--text);
+}
+
+.faq-item {
+  padding:20px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.faq-item h3 {
+  margin-bottom:7px;
+}
+
+.faq-item p {
+  color:var(--muted);
+}
+
+.social-section {
+  padding:35px 0;
+  text-align:center;
+  background:#0a1a2e;
+}
+
+.social-links {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:15px;
+}
+
+.social-links a {
+  padding:8px 13px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  color:var(--muted);
+}
+
+footer {
+  padding:25px 0;
+  text-align:center;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.whatsapp {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:200;
+  border-radius:50px;
+  background:#25d366;
+  color:#062014;
+  padding:12px 17px;
+  font-weight:900;
+  box-shadow:0 8px 25px rgba(0,0,0,.35);
+}
+
+@media(max-width:800px) {
+  .hero-grid,.about-grid {
+    grid-template-columns:1fr;
   }
-  </script>
+
+  .cards {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .navbar {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+
+@media(max-width:520px) {
+  .cards {
+    grid-template-columns:1fr;
+  }
+
+  section {
+    padding:50px 0;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ComputerStore",
+  "name":"MC TECH Laptop Solutions",
+  "telephone":"+91-9542153367",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"No. 2, 7th Main, HAL 3rd Stage, New Thippasandra",
+    "addressLocality":"Bengaluru",
+    "addressRegion":"Karnataka",
+    "postalCode":"560075",
+    "addressCountry":"IN"
+  }
+}
+</script>
 </head>
 
 <body>
-  <header>
-    <div class="container navbar">
-      <a class="brand" href="#home">MC <span>TECH</span></a>
 
-      <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <div class="container navbar">
+    <a class="brand" href="#home">MC <span>TECH</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#software">Software</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Laptop Solutions · Bengaluru</div>
+<main>
 
-          <h1>
-            MC TECH<br>
-            <span>Laptop Solutions</span>
-          </h1>
-
-          <p>
-            Looking for laptop servicing and computer support in
-            New Thippasandra, Bengaluru? Contact MC TECH Laptop
-            Solutions to enquire about available services and upgrades.
-          </p>
-
-          <div class="actions">
-            <a class="btn btn-primary" href="tel:+919542153367">
-              Call Our Shop
-            </a>
-
-            <a class="btn btn-secondary"
-               href="https://www.google.com/maps/search/?api=1&amp;query=MC+TECH+Laptop+Solutions+No+2+7th+Main+HAL+3rd+Stage+New+Thippasandra+Bengaluru+560075"
-               target="_blank" rel="noopener noreferrer">
-              Find Our Location
-            </a>
-          </div>
-        </div>
-
-        <div class="laptop-stage" aria-label="Laptop illustration">
-          <div class="laptop">
-            <div class="screen">
-              <div>
-                <strong>MC TECH</strong>
-                <small>LAPTOP SOLUTIONS</small>
-              </div>
-            </div>
-            <div class="base"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="services">
-      <div class="container">
-        <h2 class="section-heading">Laptop & Computer Services</h2>
-
-        <p class="section-intro">
-          Explore our available services in New Thippasandra, Bengaluru.
-          Contact us to confirm availability and pricing.
-        </p>
-
-<div class="cards">
-
-  <a href="services/laptop-servicing.html" class="card">
-    <div class="symbol" aria-hidden="true">💻</div>
-    <h3>Laptop Servicing</h3>
-    <p>Laptop cleaning, general servicing, overheating checks and repair support.</p>
-  </a>
-
-  <a href="services/ram-ssd-upgrade.html" class="card">
-    <div class="symbol" aria-hidden="true">⚙️</div>
-    <h3>RAM & SSD Upgrade</h3>
-    <p>Ask about compatible memory and storage upgrades.</p>
-  </a>
-
-  <a href="services/windows-installation.html" class="card">
-    <div class="symbol" aria-hidden="true">🪟</div>
-    <h3>Windows Installation</h3>
-    <p>Windows setup, driver installation and software support.</p>
-  </a>
-
-  <a href="services/motherboard-repair.html" class="card">
-    <div class="symbol" aria-hidden="true">🛠️</div>
-    <h3>Motherboard Repair</h3>
-    <p>Enquire about laptop motherboard diagnosis and repair.</p>
-  </a>
-
-  <a href="services/software-installation.html" class="card">
-    <div class="symbol" aria-hidden="true">📦</div>
-    <h3>Software Installation</h3>
-    <p>Enquire about compatible software installation.</p>
-  </a>
-
-  <a href="services/laptop-sales.html" class="card">
-    <div class="symbol" aria-hidden="true">💼</div>
-    <h3>Laptop Sales</h3>
-    <p>Contact us to check laptop availability and sales options.</p>
-  </a>
-
-</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="container about-grid">
-        <div>
-          <h2 class="section-heading">About MC TECH</h2>
-
-          <p class="section-intro">
-            MC TECH Laptop Solutions is located in New Thippasandra,
-            Bengaluru. Contact our shop to discuss your laptop or
-            computer requirements and confirm available services.
-          </p>
-
-          <ul class="check-list">
-            <li>Local shop in New Thippasandra</li>
-            <li>Enquiries by phone</li>
-            <li>Service availability confirmed before proceeding</li>
-          </ul>
-        </div>
-
-        <div class="contact-box" id="contact">
-          <h2 class="section-heading">Contact Our Shop</h2>
-
-          <p>
-            <strong>Business Name:</strong><br>
-            MC TECH Laptop Solutions
-          </p>
-
-          <p>
-            <strong>Address:</strong><br>
-            No. 2, 7th Main, HAL 3rd Stage,<br>
-            New Thippasandra, Bengaluru - 560075
-          </p>
-
-          <p>
-            <strong>Phone:</strong><br>
-            <a href="tel:+919542153367">95421 53367</a>
-          </p>
-
-          <div class="actions">
-            <a class="btn btn-primary" href="tel:+919542153367">
-              Call Now
-            </a>
-
-            <a class="btn btn-secondary"
-               href="https://www.google.com/maps/search/?api=1&amp;query=MC+TECH+Laptop+Solutions+No+2+7th+Main+HAL+3rd+Stage+New+Thippasandra+Bengaluru+560075"
-               target="_blank" rel="noopener noreferrer">
-              Google Maps
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="container">
-        <h2 class="section-heading">Frequently Asked Questions</h2>
-
-        <div class="faq-item">
-          <h3>Where is MC TECH Laptop Solutions?</h3>
-          <p>Our address is No. 2, 7th Main, HAL 3rd Stage,
-          New Thippasandra, Bengaluru - 560075.</p>
-        </div>
-
-        <div class="faq-item">
-          <h3>How can I enquire about laptop servicing?</h3>
-          <p>Call 95421 53367 to enquire about available services.</p>
-        </div>
-
-        <div class="faq-item">
-          <h3>Do you offer laptop upgrades?</h3>
-          <p>Contact us to check upgrade availability and compatibility.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="social-section" id="social">
-      <div class="container">
-        <h2 class="section-heading">Connect With MC TECH</h2>
-        <p class="section-intro" style="margin: 0 auto;">
-          Contact our shop or visit our official social media pages.
-        </p>
-
-        <div class="social-links">
-          <!-- Replace these placeholders with your real profile URLs. -->
-          <a href="https://www.instagram.com/mctech1991?vrfl=MTlqaWRzdTV0Znpubw=="
-             target="_blank" rel="noopener noreferrer">Instagram</a>
-
-          <a href="https://x.com/MCTECHLaptop"
-             target="_blank" rel="noopener noreferrer">X / Twitter</a>
-
-          <a href="https://wa.me/919542153367"
-             target="_blank" rel="noopener noreferrer">WhatsApp</a>
-
-          <a href="https://www.facebook.com/share/1ERSch6Rdg/"
-             target="_blank" rel="noopener noreferrer">Facebook</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Laptop Solutions · Bengaluru</div>
+      <h1>MC TECH<br><span>Laptop Solutions</span></h1>
       <p>
-        © <span id="year"></span>
-        MC TECH Laptop Solutions. All rights reserved.
+        Professional laptop servicing, motherboard repair,
+        Windows installation, RAM and SSD upgrades and
+        computer support in New Thippasandra, Bengaluru.
       </p>
-      <p>New Thippasandra, Bengaluru, Karnataka - 560075</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+919542153367">Call Our Shop</a>
+        <a class="btn btn-secondary"
+           href="https://www.google.com/maps/search/?api=1&amp;query=MC+TECH+Laptop+Solutions+New+Thippasandra+Bengaluru"
+           target="_blank" rel="noopener noreferrer">Find Our Location</a>
+      </div>
     </div>
-  </footer>
 
-  <a class="whatsapp"
-     href="https://wa.me/919542153367"
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Contact MC TECH on WhatsApp">
-    WhatsApp
-  </a>
+    <div class="laptop-stage">
+      <div class="laptop">
+        <div class="screen">
+          <div>
+            <strong>MC TECH</strong>
+            <small>LAPTOP SOLUTIONS</small>
+          </div>
+        </div>
+        <div class="base"></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+<section id="services">
+  <div class="container">
+    <h2 class="section-heading">Laptop & Computer Services</h2>
+    <p class="section-intro">
+      Explore our available laptop and computer services.
+      Contact us to confirm availability and pricing.
+    </p>
+
+    <div class="cards">
+
+      <a href="services/laptop-servicing.html" class="card">
+        <div class="symbol">💻</div>
+        <h3>Laptop Servicing</h3>
+        <p>Laptop cleaning, general servicing, overheating checks and repair support.</p>
+      </a>
+
+      <a href="services/ram-ssd-upgrade.html" class="card">
+        <div class="symbol">⚙️</div>
+        <h3>RAM & SSD Upgrade</h3>
+        <p>Compatible memory and storage upgrades.</p>
+      </a>
+
+      <a href="services/windows-installation.html" class="card">
+        <div class="symbol">🪟</div>
+        <h3>Windows Installation</h3>
+        <p>Windows setup, driver installation and software support.</p>
+      </a>
+
+      <a href="services/motherboard-repair.html" class="card">
+        <div class="symbol">🛠️</div>
+        <h3>Motherboard Repair</h3>
+        <p>Laptop motherboard diagnosis and repair enquiries.</p>
+      </a>
+
+      <a href="services/software-installation.html" class="card">
+        <div class="symbol">📦</div>
+        <h3>Software Installation</h3>
+        <p>Compatible software installation.</p>
+      </a>
+
+      <a href="services/laptop-sales.html" class="card">
+        <div class="symbol">💼</div>
+        <h3>Laptop Sales</h3>
+        <p>Check laptop availability and sales options.</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="software" id="software">
+  <div class="container">
+    <h2 class="section-heading">MC TECH Diagnostics Software</h2>
+    <p class="section-intro">
+      Download our MC TECH Laptop Diagnostics Suite for Windows.
+    </p>
+
+    <div class="software-box">
+      <div class="symbol">💻</div>
+      <h3>MC TECH Complete Laptop Diagnostics Suite</h3>
+      <p>
+        A Windows application for checking laptop information
+        and performing the diagnostic functions included in the software.
+      </p>
+
+      <div class="download-info">
+        <span>Windows Application</span>
+        <span>64-bit</span>
+        <span>EXE Installer / Application</span>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary"
+           href="https://github.com/maheshmas37/maheshmas37.github.io/releases/latest/download/MC_TECH_Laptop_Solutions.exe">
+          Download Software
+        </a>
+
+        <a class="btn btn-secondary"
+           href="https://github.com/maheshmas37/maheshmas37.github.io/releases">
+          View All Releases
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div>
+      <h2 class="section-heading">About MC TECH</h2>
+      <p class="section-intro">
+        MC TECH Laptop Solutions is located in New Thippasandra,
+        Bengaluru. Contact our shop to discuss your laptop
+        and computer requirements.
+      </p>
+
+      <ul class="check-list">
+        <li>Local shop in New Thippasandra</li>
+        <li>Phone enquiries</li>
+        <li>Laptop servicing and repair support</li>
+        <li>Hardware diagnostics</li>
+      </ul>
+    </div>
+
+    <div class="contact-box" id="contact">
+      <h2 class="section-heading">Contact Our Shop</h2>
+
+      <p>
+        <strong>Business Name:</strong><br>
+        MC TECH Laptop Solutions
+      </p>
+
+      <p>
+        <strong>Address:</strong><br>
+        No. 2, 7th Main, HAL 3rd Stage,<br>
+        New Thippasandra, Bengaluru - 560075
+      </p>
+
+      <p>
+        <strong>Phone:</strong><br>
+        <a href="tel:+919542153367">95421 53367</a>
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+919542153367">Call Now</a>
+        <a class="btn btn-secondary"
+           href="https://www.google.com/maps/search/?api=1&amp;query=MC+TECH+Laptop+Solutions+New+Thippasandra+Bengaluru"
+           target="_blank" rel="noopener noreferrer">Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="section-heading">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <h3>Where is MC TECH Laptop Solutions?</h3>
+      <p>No. 2, 7th Main, HAL 3rd Stage, New Thippasandra, Bengaluru - 560075.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How can I enquire about laptop servicing?</h3>
+      <p>Call 95421 53367 to enquire about available services.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Where can I download MC TECH Diagnostics Software?</h3>
+      <p>Visit the Software section on this website and click Download Software.</p>
+    </div>
+  </div>
+</section>
+
+<section class="social-section" id="social">
+  <div class="container">
+    <h2 class="section-heading">Connect With MC TECH</h2>
+    <p class="section-intro" style="margin:0 auto;">
+      Contact our shop or visit our social media pages.
+    </p>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/mctech1991?vrfl=MTlqaWRzdTV0Znpubw==" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://x.com/MCTECHLaptop" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+      <a href="https://wa.me/919542153367" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.facebook.com/share/1ERSch6Rdg/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> MC TECH Laptop Solutions. All rights reserved.</p>
+    <p>New Thippasandra, Bengaluru, Karnataka - 560075</p>
+  </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919542153367"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Contact MC TECH on WhatsApp">
+  WhatsApp
+</a>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
 </body>
 </html>
